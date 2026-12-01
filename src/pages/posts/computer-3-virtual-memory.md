@@ -5,7 +5,7 @@ slug: computer-3-virtual-memory
 tags:
   - notes
   - computer
-createdAt: 2026-11-19
+createdAt: 2026-11-21
 layout: ../../layouts/BlogPost.astro
 ---
 

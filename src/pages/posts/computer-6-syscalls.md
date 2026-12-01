@@ -5,7 +5,7 @@ slug: computer-6-syscalls
 tags:
   - notes
   - computer
-createdAt: 2026-11-19
+createdAt: 2026-11-24
 layout: ../../layouts/BlogPost.astro
 ---
 

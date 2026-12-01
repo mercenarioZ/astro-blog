@@ -5,7 +5,7 @@ slug: computer-2-file-descriptors
 tags:
   - notes
   - computer
-createdAt: 2026-11-19
+createdAt: 2026-11-20
 layout: ../../layouts/BlogPost.astro
 ---
 

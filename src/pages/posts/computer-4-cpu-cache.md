@@ -5,7 +5,7 @@ slug: computer-4-cpu-cache
 tags:
   - notes
   - computer
-createdAt: 2026-11-19
+createdAt: 2026-11-22
 layout: ../../layouts/BlogPost.astro
 ---
 

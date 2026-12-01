@@ -5,7 +5,7 @@ slug: computer-5-concurrency
 tags:
   - notes
   - computer
-createdAt: 2026-11-19
+createdAt: 2026-11-23
 layout: ../../layouts/BlogPost.astro
 ---
 
