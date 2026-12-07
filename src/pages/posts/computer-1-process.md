@@ -133,14 +133,6 @@ Two examples from my own setup:
 - `cd` has to be a builtin because `chdir` only changes the calling process.
 - The cwd is a vnode pointer in the kernel, and it survives `execve`.
 
-## Exercises
-
-1. Run `echo $fish_pid` and `ps -o pid,ppid,comm`. Draw the tree from your terminal app down to `ps`.
-2. Start `fish` inside fish, three times. What happens to `$fish_pid` and to the PPID column? Type `exit` three times.
-3. Explain in two sentences, to someone who knows only React, why `cd` can't be a normal program.
-4. Run `sleep 100 &` twice, then `ps -o pid,ppid,stat,comm`. Who is the parent of both? What does `jobs` show?
-5. Does your browser use a process or a thread for each site? Check Activity Monitor or the browser's own task manager and explain what you see.
-
 ## Sources
 
 - OSTEP ch. 4, [The Abstraction: The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)

@@ -141,14 +141,6 @@ Most React code never hits these limits, because the DOM and the network cost mo
 - A core runs many independent instructions at once and guesses branches. Long dependency chains and unpredictable branches waste that.
 - In JS: prefer typed arrays and packed arrays for large numeric data, and know that an array of objects is an array of pointers.
 
-## Exercises
-
-1. Run the puzzle with `N` set to 64, 512 and 4096. When does the gap between rows and columns appear? Compare `N * N * 4` bytes with your L1 and L2 sizes from `sysctl`.
-2. Rewrite the puzzle in C with a 2D array (`int a[N][N]`). Compile with `cc -O1` and compare the gap with Node's.
-3. Store 1,000,000 points as an array of `{x, y}` objects, then as two `Float64Array`s. Time a loop that sums all `x`. Which is faster, and why?
-4. Sort an array of random numbers, then time a loop that counts the numbers above the median, before and after sorting. Explain the result with branch prediction.
-5. Run the `sysctl` commands above. How many P-cores share one L2 cache on your Mac?
-
 ## Sources
 
 - CS:APP ch. 5, Optimizing Program Performance, and ch. 6, The Memory Hierarchy

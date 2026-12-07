@@ -159,14 +159,6 @@ Mitchell Hashimoto's line that started this series was "Learn computer, language
 - Syscalls are traps. Page faults are faults. The timer is an interrupt. All are exceptions handled by the kernel.
 - Crossing into the kernel costs far more than a function call, which is why I/O is buffered and why some calls use the commpage instead.
 
-## Exercises
-
-1. Assemble the `hello` program. Change the fd in `x0` to 2 and run `./hello 2>/dev/null`. What happened?
-2. Change `x16` to a number that isn't in `syscalls.master`. What does the kernel do? Check `$status` after.
-3. Run the `strace` command above, then run it on `node -e 'require("fs").readFileSync("/etc/hostname")'` in a `node` image. Find the `openat` and `read`.
-4. Count how many `write` calls `strace` shows for `for i in $(seq 1000); do echo $i; done` versus `seq 1000`. Why the difference?
-5. Look up the `ls` entry of every table in this series: which process ran it (part 1), which fd it wrote to (part 2), which page faults it took (part 3), and which syscalls it made (part 6).
-
 ## Sources
 
 - CS:APP ch. 8, Exceptional Control Flow, and the CMU 15-213 slides [Exceptional Control Flow: Exceptions and Processes](https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/lectures/14-ecf-procs.pdf)

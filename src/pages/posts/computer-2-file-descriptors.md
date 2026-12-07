@@ -112,14 +112,6 @@ The `close` calls matter. `wc` only sees end-of-file when every write end is clo
 - fds are inherited across `fork` and kept across `exec`.
 - `>` is `open` plus `dup2` between fork and exec. `|` is `pipe` plus two forks plus `dup2`. That gap is why fork and exec are separate.
 
-## Exercises
-
-1. Run `ls -l /dev/fd/`, then `ls -l /dev/fd/ | cat`. What changed for fd 1, and why?
-2. Run `ls /doesnotexist > out.txt`. Why does the error still appear on screen? Then try `ls /doesnotexist > out.txt 2>&1` and `ls /doesnotexist 2>&1 > out.txt`. Explain the difference with `dup2`.
-3. Run `tty`, then `tty < /dev/null`. What is `tty` actually checking?
-4. In Node, print `process.stdout.isTTY` normally and through `| cat`.
-5. Remove the shell's `close(p[1])` from the pipe code in your head. Which process hangs, and why?
-
 ## Sources
 
 - CS:APP ch. 10, System-Level I/O

@@ -199,14 +199,6 @@ Go has the same problem with goroutines and ships a tool for it. Its race detect
 - Deadlock needs four conditions. Taking locks in a fixed order breaks one of them.
 - JavaScript runs one thread per agent and never preempts a function, so plain objects are safe. `await` still splits functions, and `SharedArrayBuffer` brings real data races back, fixed with `Atomics`.
 
-## Exercises
-
-1. Run the C counter several times. Then add the mutex and run it again. Time both with `time ./count`.
-2. Run `race.mjs` a few times. Is the plain count the same every run? Why is it never above 2,000,000?
-3. Fix `addToCart` so two calls can't lose an item. Is a lock the only way?
-4. Start a Node script with a worker and count its threads with `ps -M`. Why are there more threads than workers? Hint: libuv's thread pool from the [libuv post](/posts/libuv).
-5. Write two threads that deadlock with two mutexes. Then make them take the locks in the same order.
-
 ## Sources
 
 - OSTEP ch. 26, [Concurrency: An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf)

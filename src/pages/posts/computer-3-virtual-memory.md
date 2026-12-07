@@ -157,14 +157,6 @@ In the browser, Chromium puts "pages from different websites… in different pro
 - An invalid entry gives you a segfault. A read-only shared entry gives you copy-on-write. An entry that isn't there yet gives you lazy allocation. A page on disk gives you swap.
 - V8's heap is one region in the address space of a Node process or a browser renderer process.
 
-## Exercises
-
-1. Run the fork puzzle. Run it again. Does the address change between runs? Look up ASLR in OSTEP chapter 23.
-2. Write a C program that `malloc`s 4 GB, sleeps, then writes to the first 1 GB and sleeps again. Watch its memory in Activity Monitor at each step.
-3. Run `pagesize` on your Mac. Then run `arch -x86_64 /bin/sh -c pagesize`. Why might the second number be different?
-4. Run `vmmap` on a Node process. Find the stacks for its threads and the region V8 uses for its heap.
-5. Compare `rss` and `heapUsed` from `process.memoryUsage()` before and after allocating a 100 MB `ArrayBuffer`. Which one moves, and why?
-
 ## Sources
 
 - OSTEP ch. 13, [The Abstraction: Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)
